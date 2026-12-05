@@ -1,6 +1,6 @@
 cask "daddy-menu" do
-  version "0.0.3"
-  sha256 "d7d9746d8c99d7a080f3ce1fb572bf3288a05811d19c09dbb22463e4248f0161"
+  version "0.0.4"
+  sha256 "00af5a3d7e4d191d8db2fd175cec7b74d96b7dd742bb7bb7d0cd2bd47ade5571"
 
   url "https://github.com/vicolby/daddy-menu/releases/download/v#{version}/Daddy-Menu-#{version}-arm64.dmg"
   name "Daddy Menu"
